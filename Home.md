@@ -57,5 +57,5 @@
 
 ## Дополнительные материалы
 
-1. [Методика оценки угроз безопасности информации](https://fstec.ru/tekhnicheskaya-zashchita-informatsii/dokumenty/114-spetsialnye-normativnye-dokumenty/2170-metodicheskij-dokument-utverzhden-fstek-rossii-5-fevralya-2021-g?ysclid=l8a3i70e3s870704450)
+1. [Методика оценки угроз безопасности информации ФСТЭК](https://fstec.ru/tekhnicheskaya-zashchita-informatsii/dokumenty/114-spetsialnye-normativnye-dokumenty/2170-metodicheskij-dokument-utverzhden-fstek-rossii-5-fevralya-2021-g?ysclid=l8a3i70e3s870704450)
 2. [Plantuml](https://plantuml.com/sequence-diagram)
