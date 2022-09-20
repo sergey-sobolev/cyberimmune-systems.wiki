@@ -50,10 +50,10 @@
 
 ## Учебные примеры использования кибериммунного подхода
 
-| Пример | Описание | Ссылка на репозиторий | Платформа |
-|----|----|----|----|
-| Secure update | Безопасное обновление целевой системы | * https://github.com/sergey-sobolev/secure-update - код<br>* https://github.com/sergey-sobolev/secure-update/blob/main/docs/report/report.md - описание | брокер сообщений (Kafka) |
-| Робот-доставщик | Безопасная доставка груза получателю | * https://github.com/Fishonground/delivery-robot/blob/main/report.md - описание <br>* https://github.com/Fishonground/delivery-robot - код | брокер сообщений (Kafka) |
+| Пример | Описание | Ссылка на репозиторий | Платформа | Комментарий |
+|----|----|----|----|----|
+| Secure update | Безопасное обновление целевой системы | * https://github.com/sergey-sobolev/secure-update - код<br>* https://github.com/sergey-sobolev/secure-update/blob/main/docs/report/report.md - описание | брокер сообщений (Kafka) | Отчёт подготовлен как шаблон для описания итогов командной игры на хакатоне |
+| Робот-доставщик | Безопасная доставка груза получателю | * https://github.com/Fishonground/delivery-robot/blob/main/report.md - описание <br>* https://github.com/Fishonground/delivery-robot - код | брокер сообщений (Kafka) | Работа одного из участников внутреннего "пре-хакатона"
 
 ## Дополнительные материалы
 
