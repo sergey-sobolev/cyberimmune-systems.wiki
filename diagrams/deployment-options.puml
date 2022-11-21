@@ -1,0 +1,62 @@
+@startuml "Развёртывание с docker"
+
+node "VM\n(*nix)" {
+    frame "docker network" {
+        frame "docker container2" as dc2 {
+            component Entity2 as e2
+        } 
+        frame "docker container1" as dc1 {
+            component Entity1 as e1
+        } 
+        frame "docker container3" {
+            component "Message Broker" as broker
+        }
+        frame "docker container4" {
+            component "Security monitor" as sm
+        }
+    }
+}
+
+e2 --> broker
+e1 --> broker
+broker --> sm
+
+@enduml
+
+@startuml "Развёртывание в облачных сервисах"
+
+node "VM\n(*nix)" {
+    component Entity2 as e2
+    component Entity1 as e1
+    component "Message Broker" as broker
+    component "Security monitor" as sm
+}
+
+e2 --> broker
+e1 --> broker
+broker --> sm
+
+@enduml
+
+@startuml "Развёртывание в облачных сервисах с использованием screen"
+
+node "VM\n(*nix)" {
+    frame "screen session2" as dc2 {
+        component Entity2 as e2
+    } 
+    frame "screen session1" as dc1 {
+        component Entity1 as e1
+    } 
+    frame "screen session3" {
+        component "Message Broker" as broker
+    }
+    frame "screen session4" {
+        component "Security monitor" as sm
+    }
+}
+
+e2 --> broker
+e1 --> broker
+broker --> sm
+
+@enduml
