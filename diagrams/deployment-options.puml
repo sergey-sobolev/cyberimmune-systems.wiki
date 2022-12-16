@@ -23,6 +23,39 @@ broker --> sm
 
 @enduml
 
+@startuml "Развёртывание с docker (transparent, reverse)"
+
+skinparam monochrome reverse
+skinparam backgroundcolor transparent
+
+
+node "VM\n(*nix)" {
+    frame "docker network" {
+        frame "docker container2" as dc2 {
+            component Entity2 as e2
+        } 
+        frame "docker container1" as dc1 {
+            component Entity1 as e1
+        } 
+        frame "docker container3" {
+            component "Message Broker" as broker
+        }
+        frame "docker container4" {
+            component "Security monitor" as sm
+            artifact "security policies" as sp
+            sm -- sp
+        }
+    }
+}
+
+e2 --> broker
+e1 --> broker
+broker --> sm
+
+
+@enduml
+
+
 @startuml "Развёртывание в облачных сервисах"
 
 node "VM\n(*nix)" {
